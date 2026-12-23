@@ -10,3 +10,4 @@ Our recent terahertz spectroscopic experiments (yes, we are fumbling with terahe
 
 The full story can be found in [arXiv:2608.08587](https://doi.org/10.48550/arXiv.2608.08587).
 
+![Multimagnons probed by terahertz light](/assets/images/banner_261223.png)

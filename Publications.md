@@ -94,6 +94,15 @@ citations_selected:
     Publisher: Nature Research
     URL: https://doi.org/10.1038/nphys3914
 citations:
+  - Authors: Yu, Bocheng; Omar, Otkur; Meng, Jing; Yang, Yanran; Wang, Zengyao; Jiang, Zhenmeng; He, Lunhua; Lu, Huaile; Xie, Wu; Xu, Yang; Zhan, Qingfeng; Ma, Jie; Gao*, Shang; Shiroka*, Toni; Shang*, Tian;
+    Title: 'Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba<sub>3</sub>MnTa<sub>2</sub>O<sub>9</sub>'
+    Publication: 'arXiv preprint arXiv:2612.29931'
+    Volume: ''
+    Number: ''
+    Pages: ''
+    Year: '2026'
+    Publisher:
+    URL: https://arxiv.org/abs/2612.29931
   - Authors: Cheng, Donger; Omar, Otkur; Wei, Wenbin; Embs, Jan Peter; Wang, Xiao; Su, Cheng; Cheng, Hui; Fu, Zhengdong; Liu, Xinzhi; Jin, Wentao; Hu, Ze; Luo, Wei; Wang, Liming; Hao, Jiazheng; Shen, Feiran; He, Lunhua; Gao*, Shang; Feng*, Erxi;
     Title: 'Stripe antiferromagnetic order and spin dynamics in the Shastry-Sutherland Ising compound Er<sub>2</sub>Be<sub>2</sub>GeO<sub>7</sub>'
     Publication: 'arXiv preprint arXiv:2610.36799'
