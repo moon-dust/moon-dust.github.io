@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  “multimagnons probed by terahertz"
+title:  Multimagnons probed by terahertz
 date:   2026-12-23 21:18:00 +0800
 categories: research
 ---
